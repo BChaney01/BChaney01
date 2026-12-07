@@ -1,4 +1,4 @@
-# Hi, I'm BChaney01 👋
+# Hi, I'm Kennique 👋
 ### IT Implementation & Operations Systems Specialist | Documentation & Workflow Design
 
 I specialize in turning complex operational workflows into clean, repeatable systems—bridging the gap between technical platforms and the teams who use them. With a background in **logistics operations, IT support troubleshooting, and Docs-as-Code documentation**, I build onboarding checklists, configuration templates, and self-service knowledge hubs that help teams launch smoothly.
