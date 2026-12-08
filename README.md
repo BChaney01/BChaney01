@@ -13,6 +13,9 @@ I specialize in turning complex operational workflows into clean, repeatable sys
 
 ---
 
+| **[Client Implementation Demo](https://github.com)** | SaaS Onboarding & Data Mapping | End-to-end client rollout package featuring a 4-week implementation checklist, CSV schema mapping guide, and Go-Live SOP. |
+
+
 ### 📂 Featured Implementation & Systems Portfolio
 
 | Project | Focus Area | What It Demonstrates |
